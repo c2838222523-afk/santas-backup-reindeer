@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 """Santa's Backup Reindeer: The One-Line Naming Contest (make.fun).
 
-v1 draft. Candidates considered: On-Call (schedule joke), Overtime,
-Recalculating (GPS joke), Spare (only remembered when something pops),
-Probation (permanent trial period). First draft goes with On-Call:
-one night of work a year, a full year of complaining about it.
+v2 revision: v1 named him On-Call and leaned on the obvious schedule
+joke (one night of work, 364 days of complaining) -- funny, but the
+first thing anyone would think of. Reworked around a status nobody
+expects a reindeer to have: Probation. Two hundred Christmases of
+backup duty and HR still calls him "the new guy" -- the name, the
+timescale, and the punchline now land in one breath, and it is
+shorter than v1.
 """
 
 import os
 
-ENTRY = "Meet On-Call, Santa's backup reindeer: he works one night a year and complains about it for the other 364."
+ENTRY = "Meet Probation: after 200 Christmases as Santa's backup, HR still calls him 'the new guy.'"
 
 
 def main() -> None:
